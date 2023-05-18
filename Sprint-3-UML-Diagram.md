@@ -17,9 +17,9 @@
 ![Sp3Development - Component Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/56e7e75d-3403-414d-a35c-a8ed35a0a903)
 
 # Physical View
-## Component Diagram
+## Deployment Diagram
+![Sp3Physical - Deployment Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/c2505a0f-b053-4831-9827-b0f99f69f2a4)
 
-![Sp3Development - Component Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/3bbf809d-2994-49da-ace1-c93a90ec232c)
 # Scenario View
 ## Use Case Diagram
 ![Sp3Scenario - Use Case Diagrams](https://github.com/Phathumzi/shift/assets/115710538/36a2e3e1-4f3f-4271-9449-682e7a2df146)
