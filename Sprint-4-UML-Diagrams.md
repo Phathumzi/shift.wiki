@@ -5,10 +5,17 @@
 
 ![Sp4Logic - Updated Class Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/ed4f4aa1-7ace-40bd-83fa-171565ae48f5)
 
+## State Diagram - Play Tic Tac Toe
+![Sp3Logic - State Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/178736a6-c80a-4747-85f4-5acbc6ddd034)
+
 
 # Process View
-## Sequence Diagram
+## Sprint 3 Sequence Diagram - Play Tic Tac Toe
 ![Sp3Process - Sequence Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/1a2133d3-021b-445e-8d24-b4a1787f2064)
+
+## Sprint 3 Sequence Diagram - Watch Game
+![Watch Game Sequence Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/e7c92242-22a7-4479-87b7-9e210b04e65d)
+
 
 # Development View
 ## Component Diagram
