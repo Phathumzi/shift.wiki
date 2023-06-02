@@ -19,9 +19,10 @@
 
 # Development View
 ## Component Diagram
-
+![Sp4Development - Component Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/64763212-9ae6-46f5-96b4-790494c2ffc6)
 
 # Physical View
+
 ## Deployment Diagram
 ![Sp3Physical - Deployment Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/c2505a0f-b053-4831-9827-b0f99f69f2a4)
 
