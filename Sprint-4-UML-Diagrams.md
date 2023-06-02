@@ -1,12 +1,9 @@
-### **The Following diagrams are based on the following user story: As a user looking to play a game, I can select the Tick-Tac-Toe game option on the Available Games page, so that I can play a game of Tick-Tac-Toe**
+### **The Following diagrams are based on the following user story: Play Tic Tac Toe & Overall System UML Diagrams**
 # Logic View
 
-## State Diagram
-![Sp3Logic - State Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/d1ad08aa-47af-4740-9d3a-6935d7e538e4)
-
 ## Class Diagram
+![Sp4Logic - Updated Class Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/7bfddd89-d2b2-429a-abc1-9507c5c863fa)
 
-![Sp3Logic - Updated Class Diagram](https://github.com/Phathumzi/shift/assets/115710538/fd49e4b4-335c-4707-92ec-19d891724376)
 
 # Process View
 ## Sequence Diagram
