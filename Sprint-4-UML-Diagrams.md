@@ -2,7 +2,8 @@
 # Logic View
 
 ## Class Diagram
-![Sp4Logic - Updated Class Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/7bfddd89-d2b2-429a-abc1-9507c5c863fa)
+
+![Sp4Logic - Updated Class Diagram drawio](https://github.com/Phathumzi/shift/assets/115710538/ed4f4aa1-7ace-40bd-83fa-171565ae48f5)
 
 
 # Process View
